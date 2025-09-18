@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "title": "Potholes on Main Street",
+    "description": "Multiple potholes making it unsafe for vehicles.",
+    "category": "Road",
+    "location": "Main St, Downtown",
+    "status": "Open",
+    "createdAt": "2025-01-05T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Streetlight not working",
+    "description": "Streetlight near park is out for weeks.",
+    "category": "Electricity",
+    "location": "Green Park, Sector 5",
+    "status": "Resolved",
+    "createdAt": "2025-02-12T12:30:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Overflowing garbage bin",
+    "description": "Needs immediate cleanup to avoid health issues.",
+    "category": "Sanitation",
+    "location": "Market Road",
+    "status": "Open",
+    "createdAt": "2025-03-20T08:45:00.000Z"
+  }
+]
+
